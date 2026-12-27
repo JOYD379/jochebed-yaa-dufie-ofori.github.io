@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Automatic Plant Watering System | Jochebed Ofori</title>
+    <link rel="stylesheet" href="../style.css">
+
+    <style>
+        .project-page {
+            max-width: 1050px;
+            margin: auto;
+            padding: 60px 24px;
+        }
+
+        .back-link {
+            color: var(--accent);
+            text-decoration: none;
+            display: inline-block;
+            margin-bottom: 35px;
+        }
+
+        .project-hero {
+            margin-bottom: 50px;
+        }
+
+        .project-hero h1 {
+            font-size: clamp(34px, 5vw, 58px);
+            margin: 15px 0;
+        }
+
+        .project-hero p,
+        .project-section p {
+            line-height: 1.8;
+            max-width: 800px;
+        }
+
+        .project-section {
+            margin: 55px 0;
+        }
+
+        .project-section h2 {
+            color: var(--accent);
+            margin-bottom: 20px;
+        }
+
+        .project-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 18px;
+        }
+
+        .project-gallery img {
+            width: 100%;
+            border-radius: 12px;
+            object-fit: cover;
+        }
+
+        .document-link {
+            display: inline-block;
+            margin: 10px 12px 10px 0;
+            padding: 13px 20px;
+            border: 1px solid var(--accent);
+            border-radius: 8px;
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        .project-note {
+            padding: 20px;
+            border-left: 3px solid var(--accent);
+            background: rgba(255,255,255,0.04);
+            border-radius: 8px;
+        }
+    </style>
+</head>
+
+<body>
+
+<main class="project-page">
+
+    <a href="../index.html" class="back-link">
+        ← Back to Portfolio
+    </a>
+
+    <header class="project-hero">
+        <p class="eyebrow">ENGINEERING PROJECT</p>
+
+        <h1>Automatic Plant <span>Watering System</span></h1>
+
+        <p>
+            An Arduino-based automated irrigation system designed
+            to monitor soil moisture and control water delivery
+            according to the moisture level of the soil.
+        </p>
+    </header>
+
+    <section class="project-section">
+        <h2>01. Project Overview</h2>
+        <p>
+            This project explores the use of embedded systems
+            and sensor-based automation in agriculture.
+            An FC-28 soil moisture sensor provides readings
+            to an Arduino Uno, which controls a water pump
+            through a relay module.
+        </p>
+    </section>
+
+    <section class="project-section">
+        <h2>02. Problem Statement</h2>
+        <p>
+            Manual watering may result in inconsistent soil
+            moisture management. This project investigates
+            how a simple automated system can monitor soil
+            conditions and support timely irrigation.
+        </p>
+    </section>
+
+    <section class="project-section">
+        <h2>03. Hardware and Components</h2>
+        <ul>
+            <li>Arduino Uno</li>
+            <li>FC-28 soil moisture sensor</li>
+            <li>5V relay module</li>
+            <li>DC water pump (12V, 4.5W)</li>
+            <li>Breadboard and jumper wires</li>
+            <li>External power supply for the pump</li>
+        </ul>
+    </section>
+
+    <section class="project-section">
+        <h2>04. Project Gallery</h2>
+
+        <p>
+            Photographs of the prototype, wiring,
+            components and testing will be added here.
+        </p>
+
+        <div class="project-gallery">
+            <!-- Add your project photographs here -->
+        </div>
+    </section>
+
+    <section class="project-section">
+        <h2>05. System Design and Documentation</h2>
+        <p>
+            This section will contain the circuit schematic,
+            wiring diagram, system architecture and Arduino code.
+        </p>
+    </section>
+
+    <section class="project-section">
+        <h2>06. Project Presentation</h2>
+        <p>
+            The project presentation will be available here
+            for visitors to view.
+        </p>
+
+        <!-- Presentation link will be added here -->
+    </section>
+
+    <section class="project-section">
+        <h2>07. Learning Outcomes</h2>
+        <div class="project-note">
+            <p>
+                This project provided practical exposure to
+                sensor interfacing, Arduino programming,
+                relay control and embedded-system design.
+            </p>
+        </div>
+    </section>
+
+</main>
+
+</body>
+</html>
