@@ -1,0 +1,326 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gas Detection System | Jochebed Yaa Dufie Ofori</title>
+
+    <link rel="stylesheet" href="../style.css">
+
+    <style>
+        .project-page {
+            max-width: 1100px;
+            margin: auto;
+            padding: 50px 25px;
+        }
+
+        .project-hero {
+            padding: 55px 30px;
+            text-align: center;
+            background: #111d30;
+            border: 1px solid rgba(0, 217, 255, 0.2);
+            border-radius: 16px;
+            margin-bottom: 35px;
+        }
+
+        .project-hero h1 {
+            color: #00d9ff;
+            font-size: 2.3rem;
+            margin-bottom: 15px;
+        }
+
+        .project-hero p {
+            color: #b9c9d8;
+            line-height: 1.8;
+        }
+
+        .project-section {
+            margin-bottom: 35px;
+            padding: 28px;
+            background: #111d30;
+            border: 1px solid rgba(0, 217, 255, 0.15);
+            border-radius: 14px;
+        }
+
+        .project-section h2 {
+            color: #00d9ff;
+            margin-bottom: 18px;
+        }
+
+        .project-section p,
+        .project-section li {
+            color: #d0dbe6;
+            line-height: 1.8;
+        }
+
+        .project-section ul {
+            padding-left: 22px;
+        }
+
+        .project-tags {
+            margin-top: 20px;
+            color: #00d9ff;
+            line-height: 2;
+        }
+
+        .document-link {
+            background: #0b1728;
+            border: 1px solid rgba(0, 217, 255, 0.2);
+            border-radius: 12px;
+            padding: 22px;
+            margin-top: 18px;
+        }
+
+        .document-link h3 {
+            color: #00d9ff;
+        }
+
+        .document-link p {
+            color: #b9c9d8;
+        }
+
+        .document-link a {
+            display: inline-block;
+            margin-top: 12px;
+            padding: 11px 18px;
+            background: #00d9ff;
+            color: #081321;
+            text-decoration: none;
+            font-weight: 600;
+            border-radius: 7px;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 20px;
+            color: #00d9ff;
+            text-decoration: none;
+        }
+
+        @media (max-width: 650px) {
+            .project-page {
+                padding: 30px 15px;
+            }
+
+            .project-hero h1 {
+                font-size: 1.8rem;
+            }
+
+            .project-section {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<main class="project-page">
+
+    <!-- PROJECT HERO -->
+    <header class="project-hero">
+        <h1>Arduino-Based Gas Detection System</h1>
+
+        <p>
+            An embedded electronics project designed to monitor
+            gas levels using an MQ-2 sensor and provide visual
+            alerts through an Arduino-controlled system.
+        </p>
+
+        <div class="project-tags">
+            Arduino | MQ-2 Sensor | Embedded Systems |
+            Electronics | Gas Monitoring
+        </div>
+    </header>
+
+    <!-- 01 PROJECT OVERVIEW -->
+    <section class="project-section">
+        <h2>01. Project Overview</h2>
+
+        <p>
+            The Arduino-Based Gas Detection System is an
+            embedded electronics project developed to detect
+            changes in the concentration of combustible gases
+            within its surrounding environment.
+        </p>
+
+        <p>
+            The system uses an MQ-2 gas sensor to monitor
+            changes in gas-sensitive output. An Arduino Uno
+            processes the sensor readings and communicates
+            information through an LCD display. A visual
+            warning system provides an additional indication
+            when the measured level reaches a predefined
+            threshold.
+        </p>
+    </section>
+
+    <!-- 02 PROBLEM STATEMENT -->
+    <section class="project-section">
+        <h2>02. Problem Statement</h2>
+
+        <p>
+            The presence of combustible gases in enclosed
+            environments can create safety concerns,
+            particularly where gas leaks may go unnoticed.
+            This project explores how low-cost electronic
+            components and microcontroller technology can
+            be combined to monitor gas levels and provide
+            an observable warning when readings increase.
+        </p>
+    </section>
+
+    <!-- 03 PROJECT OBJECTIVES -->
+    <section class="project-section">
+        <h2>03. Project Objectives</h2>
+
+        <ul>
+            <li>Interface an MQ-2 gas sensor with an Arduino Uno.</li>
+            <li>Read and process sensor output.</li>
+            <li>Display gas sensor readings on an LCD.</li>
+            <li>Provide visual alerts using an LED indicator system.</li>
+            <li>Explore relay control within an embedded system.</li>
+            <li>Understand sensor interfacing and microcontroller programming.</li>
+        </ul>
+    </section>
+
+    <!-- 04 HARDWARE COMPONENTS -->
+    <section class="project-section">
+        <h2>04. Hardware Components</h2>
+
+        <ul>
+            <li>Arduino Uno microcontroller</li>
+            <li>MQ-2 gas sensor module</li>
+            <li>LCD display</li>
+            <li>5V relay module</li>
+            <li>Red, yellow and green LEDs</li>
+            <li>Resistors</li>
+            <li>Breadboard and jumper wires</li>
+        </ul>
+    </section>
+
+    <!-- 05 WORKING PRINCIPLE -->
+    <section class="project-section">
+        <h2>05. System Working Principle</h2>
+
+        <p>
+            The MQ-2 sensor responds to certain combustible
+            gases and smoke by changing its electrical
+            resistance. Its module provides an output that
+            can be read by the Arduino.
+        </p>
+
+        <p>
+            The Arduino processes the sensor reading and
+            compares it with a programmed threshold.
+            The resulting information is communicated
+            through the LCD and visual LED indicators.
+            The relay module is included as part of the
+            electronic control system.
+        </p>
+    </section>
+
+    <!-- 06 CIRCUIT DESIGN -->
+    <section class="project-section">
+        <h2>06. Circuit Design and Connections</h2>
+
+        <p>
+            This section will contain the circuit schematic
+            and a technical explanation of the connections
+            between the Arduino Uno, MQ-2 sensor, LCD,
+            relay and LED indicators.
+        </p>
+
+        <p>
+            The final circuit documentation will be added
+            after the schematic has been prepared and checked.
+        </p>
+    </section>
+
+    <!-- 07 ARDUINO PROGRAMMING -->
+    <section class="project-section">
+        <h2>07. Arduino Programming</h2>
+
+        <p>
+            The Arduino program handles sensor data
+            acquisition, threshold comparison, LCD
+            communication and visual warning indicators.
+        </p>
+
+        <p>
+            The complete source code will be made available
+            here for visitors to explore.
+        </p>
+    </section>
+
+    <!-- 08 PROJECT GALLERY -->
+    <section class="project-section">
+        <h2>08. Project Gallery</h2>
+
+        <p>
+            Photographs of the assembled circuit,
+            component arrangement and completed prototype
+            will be displayed in this section.
+        </p>
+    </section>
+
+    <!-- 09 TESTING -->
+    <section class="project-section">
+        <h2>09. Testing and Observations</h2>
+
+        <p>
+            This section will document the testing process,
+            observed sensor readings, system responses
+            and any challenges encountered during
+            implementation.
+        </p>
+    </section>
+
+    <!-- 10 LEARNING OUTCOMES -->
+    <section class="project-section">
+        <h2>10. Engineering Skills and Learning Outcomes</h2>
+
+        <ul>
+            <li>Microcontroller programming with Arduino.</li>
+            <li>Gas sensor interfacing and analogue signal reading.</li>
+            <li>LCD interfacing and information display.</li>
+            <li>Relay and LED control.</li>
+            <li>Electronic circuit assembly and troubleshooting.</li>
+            <li>Embedded system design and testing.</li>
+        </ul>
+    </section>
+
+    <!-- 11 DOCUMENTATION -->
+    <section class="project-section">
+        <h2>11. Project Documentation</h2>
+
+        <p>
+            Technical documentation, circuit diagrams
+            and source code will be provided here.
+        </p>
+    </section>
+
+    <!-- CONCLUSION -->
+    <section class="project-section">
+        <h2>12. Conclusion</h2>
+
+        <p>
+            This project demonstrates the integration of
+            gas sensing technology, microcontroller
+            programming and electronic indicators in a
+            basic gas monitoring system. It provided
+            practical experience in embedded electronics,
+            component interfacing and system development.
+        </p>
+    </section>
+
+    <a class="back-link" href="../index.html">
+        ← Back to Portfolio
+    </a>
+
+</main>
+
+</body>
+</html>
