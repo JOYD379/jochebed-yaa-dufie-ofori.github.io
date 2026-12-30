@@ -181,12 +181,10 @@ header {
    5. PROJECT CARDS
 ================================= */
 
-
-.projects-grid {
+.project-grid {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 20px;
-    width: 100%;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
 }
 
 .project-card {
